@@ -1,35 +1,4 @@
-
-
-</details-menu></div>
-</details></div>
-</nav>
-  </div>
-
-
-<div class="container-xl clearfix new-discussion-timeline px-3 px-md-4 px-lg-5">
-  <div id="repo-content-pjax-container" class="repository-content " >
-
-    
-      
-  <div id="wiki-wrapper" class="page">
-    <div class="d-flex flex-column flex-md-row gh-header">
-      <h1 class="flex-auto min-width-0 mb-2 mb-md-0 mr-0 mr-md-2 gh-header-title">Home</h1>
-
-        <div class="mt-0 mt-lg-1 flex-shrink-0 gh-header-actions">
-          <a href="#wiki-pages-box" class="d-md-none ">Jump to bottom</a>
-
-        </div>
-    </div>
-
-    <div class="mt-2 mt-md-1 pb-3 gh-header-meta">
-      Corey edited this page <relative-time datetime="2021-01-20T12:59:34Z" class="no-wrap">Jan 20, 2021</relative-time>
-      &middot;
-      <a href="/project-saphire-xi/saphire/wiki/Home/_history" class="Link--muted">
-        57 revisions
-      </a>
-    </div>
-
-  <div id="wiki-content" class="mt-4">
+<div id="wiki-content" class="mt-4">
     <div class="gutter-condensed gutter-lg flex-column flex-md-row d-flex">
 
   <div class="flex-shrink-0 col-12 col-md-9 mb-4 mb-md-0">        <div id="wiki-body" class="gollum-markdown-content">
