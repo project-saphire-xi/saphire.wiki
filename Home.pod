@@ -208,11 +208,6 @@
         <li class="Box-row wiki-more-pages">
           <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/What-Works">What Works</a></strong>
         </li>
-        <li class="Box-row wiki-more-pages-link">
-          <button type="button" class="f6 mx-auto btn-link Link--muted js-wiki-more-pages-link">
-            Show 25 more pages…
-          </button>
-        </li>
     </ul>
   </div>
 </div>
