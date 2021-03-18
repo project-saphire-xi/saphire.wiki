@@ -1,0 +1,319 @@
+
+
+</details-menu></div>
+</details></div>
+</nav>
+  </div>
+
+
+<div class="container-xl clearfix new-discussion-timeline px-3 px-md-4 px-lg-5">
+  <div id="repo-content-pjax-container" class="repository-content " >
+
+    
+      
+  <div id="wiki-wrapper" class="page">
+    <div class="d-flex flex-column flex-md-row gh-header">
+      <h1 class="flex-auto min-width-0 mb-2 mb-md-0 mr-0 mr-md-2 gh-header-title">Home</h1>
+
+        <div class="mt-0 mt-lg-1 flex-shrink-0 gh-header-actions">
+          <a href="#wiki-pages-box" class="d-md-none ">Jump to bottom</a>
+
+        </div>
+    </div>
+
+    <div class="mt-2 mt-md-1 pb-3 gh-header-meta">
+      Corey edited this page <relative-time datetime="2021-01-20T12:59:34Z" class="no-wrap">Jan 20, 2021</relative-time>
+      &middot;
+      <a href="/project-saphire-xi/saphire/wiki/Home/_history" class="Link--muted">
+        57 revisions
+      </a>
+    </div>
+
+  <div id="wiki-content" class="mt-4">
+    <div class="gutter-condensed gutter-lg flex-column flex-md-row d-flex">
+
+  <div class="flex-shrink-0 col-12 col-md-9 mb-4 mb-md-0">        <div id="wiki-body" class="gollum-markdown-content">
+            <div class="markdown-body">
+              <p>This is the wiki for Project Saphire XI - an open-source server emulator for FFXI.</p>
+<h1>
+<a id="user-content-general" class="anchor" href="#general" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>General</h1>
+<p>General articles about the project.</p>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/What-Works">What Works</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Quick-Start-Guide">Quick Start Guide</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Frequently-Asked-Questions">Frequently Asked Questions</a></li>
+</ul>
+<h1>
+<a id="user-content-client-setup" class="anchor" href="#client-setup" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Client Setup</h1>
+<p>Instructions for installing FFXI, connecting to a private server, and keeping the game updated.</p>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Client-setup-%5BWindows%5D">Windows 10</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Miscellaneous-(Client)">Common Concerns</a></li>
+</ul>
+<h1>
+<a id="user-content-server-setup" class="anchor" href="#server-setup" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Server Setup</h1>
+<p>Instructions for cloning, building, running, and updating a Project Saphire XI server.</p>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Server-setup-and-maintenance-%5BWindows-10%5D">Windows 10</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Server-Setup-and-Maintenance-%5BLinux%5D">Linux</a></li>
+</ul>
+<h1>
+<a id="user-content-server-administration" class="anchor" href="#server-administration" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a href="https://github.com/project-saphire-xi/saphire/wiki/Server-Administration">Server Administration</a>
+</h1>
+<p>Information for new server administrators.</p>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Miscellaneous-(Server)">Common Issues &amp; Tweaks</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Useful-SQL-queries">Useful SQL Queries</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Database-Management">Database Management</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Debugging">Debugging</a></li>
+</ul>
+<h1>
+<a id="user-content-development" class="anchor" href="#development" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a href="https://github.com/project-saphire-xi/saphire/wiki/Development">Development</a>
+</h1>
+<p>Information for developers who work on Project Saphire XI.</p>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/GitHub-and-Contributing">GitHub and Contributing</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/General-Development">General Development</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Lua-Guide-and-Gotchas">Lua Guide and Gotchas</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Spatial-Orientation-and-Relative-Positions">Spatial Orientation and Relative Positions</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Understanding-variables-%E2%80%94-a-brief-guide">Understanding Variables</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Performance-Profiling-with-Tracy">Performance Profiling with Tracy</a></li>
+</ul>
+<h1>
+<a id="user-content-project-meta" class="anchor" href="#project-meta" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a href="https://github.com/project-saphire-xi/saphire/wiki/Project-Meta">Project Meta</a>
+</h1>
+<p>Information relating to the "meta" of Project Saphire XI - like project goals, codes of conduct, project roadmaps, and licensing information.</p>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Project-Focus">Project Focus</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Contributor-Conduct">Contributor Conduct</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Staff-Conduct">Staff Conduct</a></li>
+</ul>
+<h1>
+<a id="user-content-server-list" class="anchor" href="#server-list" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a class="internal present" href="/project-saphire-xi/saphire/wiki/Topaz-Servers">Server List</a>
+</h1>
+<p>List of known public Topaz servers, if you want to join one, or test out Topaz before setting up your own.</p>
+<h1>
+<a id="user-content-resources" class="anchor" href="#resources" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><a href="https://github.com/project-saphire-xi/saphire/wiki/Resources">Resources</a>
+</h1>
+<p>Additional resources and tools of interest to administrators, developers, or players.</p>
+
+            </div>
+
+        </div>
+</div>
+
+    <div class="flex-shrink-0 col-12 col-md-3">        <div class="wiki-rightbar">
+          <div id="wiki-pages-box" class="mb-4 wiki-pages-box js-wiki-pages-box" role="navigation">
+            
+<div class="Box Box--condensed color-shadow-small">
+  <div class="Box-header js-wiki-toggle-collapse" style="cursor: pointer">
+    <h3 class="Box-title">
+      <svg class="octicon octicon-triangle-down js-wiki-sidebar-toggle-display d-none" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M4.427 7.427l3.396 3.396a.25.25 0 00.354 0l3.396-3.396A.25.25 0 0011.396 7H4.604a.25.25 0 00-.177.427z"></path></svg>
+      <svg class="octicon octicon-triangle-right js-wiki-sidebar-toggle-display" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.427 4.427l3.396 3.396a.25.25 0 010 .354l-3.396 3.396A.25.25 0 016 11.396V4.604a.25.25 0 01.427-.177z"></path></svg>
+      Pages <span title="40" class="Counter Counter--gray ">40</span>
+    </h3>
+  </div>
+  <div class="d-none js-wiki-sidebar-toggle-display">
+    <div class="filter-bar">
+      <input type="text" id="wiki-pages-filter" class="form-control input-sm input-block js-filterable-field" placeholder="Find a Page…" aria-label="Find a Page…">
+    </div>
+
+    <ul class="m-0 p-0 list-style-none" data-filterable-for="wiki-pages-filter" data-filterable-type="substring" data-pjax>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki">Home</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/2021-Setup-Guide">2021 Setup Guide</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Client-Setup-%5BWindows%5D">Client Setup [Windows]</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/CMake-Build-Guide">CMake Build Guide</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Contributor-Conduct">Contributor Conduct</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Database-Management">Database Management</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Debugging">Debugging</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Developer-Guide---Intro">Developer Guide   Intro</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Developer-Workflow">Developer Workflow</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Development">Development</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Frequently-Asked-Questions">Frequently Asked Questions</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/General-Development">General Development</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/GitHub-and-Contributing">GitHub and Contributing</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/How-Can-I-Help">How Can I Help</a></strong>
+        </li>
+        <li class="Box-row">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/How-to-script-a-Mob">How to script a Mob</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Lua-Guide-and-Gotchas">Lua Guide and Gotchas</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Maintaining-Your-Fork">Maintaining Your Fork</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Migration-Guide">Migration Guide</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Misc-ID-reference-lists">Misc ID reference lists</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Miscellaneous-(Client)">Miscellaneous (Client)</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Miscellaneous-(Server)">Miscellaneous (Server)</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Model-ID-Reference">Model ID Reference</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Performance-Profiling-with-Tracy">Performance Profiling with Tracy</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Post-Install-Guide">Post Install Guide</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Project-Focus">Project Focus</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Project-History">Project History</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Quick-Start-Guide">Quick Start Guide</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Resources">Resources</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Server-Administration">Server Administration</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Server-Setup-and-Maintenance-%5BLinux%5D">Server Setup and Maintenance [Linux]</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Server-Setup-and-Maintenance-%5BWindows-10%5D">Server Setup and Maintenance [Windows 10]</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Sol-Refactor">Sol Refactor</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Spatial-Orientation-and-Relative-Positions">Spatial Orientation and Relative Positions</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Staff-Conduct">Staff Conduct</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Topaz-Servers">Topaz Servers</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Trusts">Trusts</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Understanding-variables-%E2%80%94-a-brief-guide">Understanding variables — a brief guide</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Useful-SQL-queries">Useful SQL queries</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/Using-GitHub">Using GitHub</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages">
+          <strong><a class="d-block" href="/project-saphire-xi/saphire/wiki/What-Works">What Works</a></strong>
+        </li>
+        <li class="Box-row wiki-more-pages-link">
+          <button type="button" class="f6 mx-auto btn-link Link--muted js-wiki-more-pages-link">
+            Show 25 more pages…
+          </button>
+        </li>
+    </ul>
+  </div>
+</div>
+
+          </div>
+
+            <div class="gollum-markdown-content">
+              <div class="Box Box--condensed mb-4">
+                <div
+                  class="Box-body wiki-custom-sidebar markdown-body">
+                  <p><a href="https://github.com/project-saphire-xi/saphire/wiki">Home</a></p>
+<ul>
+<li>General
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/What-Works">What Works</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Quick-Start-Guide">Quick Start Guide</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Frequently-Asked-Questions">Frequently Asked Questions</a></li>
+</ul>
+</li>
+<li>Client Setup
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Client-setup-%5BWindows%5D">Windows 10</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Miscellaneous-(Client)">Common Concerns</a></li>
+</ul>
+</li>
+<li>Server Setup + Maintenance
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Server-setup-and-maintenance-%5BWindows-10%5D">Windows 10</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Server-Setup-and-Maintenance-%5BLinux%5D">Linux</a></li>
+</ul>
+</li>
+<li>
+<a href="https://github.com/project-saphire-xi/saphire/wiki/Server-Administration">Server Administration</a>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Miscellaneous-(Server)">Common Issues &amp; Tweaks</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Useful-SQL-queries">Useful SQL Queries</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Database-Management">Database Management</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Debugging">Debugging</a></li>
+</ul>
+</li>
+<li>
+<a href="https://github.com/project-saphire-xi/saphire/wiki/Development">Development</a>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/GitHub-and-Contributing">GitHub and Contributing</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Guides-(Development)">Guides and Articles</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/General-Development">General Development</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/CMake-Build-Guide">CMake Build Guide</a></li>
+</ul>
+</li>
+<li>
+<a href="https://github.com/project-saphire-xi/saphire/wiki/Project-Meta">Project Meta</a>
+<ul>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Project-Focus">Project Focus</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Contributor-Conduct">Contributor Conduct</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Staff-Conduct">Staff Conduct</a></li>
+</ul>
+</li>
+<li><a class="internal present" href="/project-saphire-xi/saphire/wiki/Topaz-Servers">Server List</a></li>
+<li><a href="https://github.com/project-saphire-xi/saphire/wiki/Resources">Resources</a></li>
+</ul>
+
+                </div>
+              </div>
+            </div>
+        </div>
+     </div>
+   </div>
+</div>
+    </main>
+  </div>
+</div>
+  </body>
+</html>
